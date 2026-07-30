@@ -15,7 +15,7 @@ import {
 } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { ParticleButton as Button } from "@/components/ui/particle-button";
+import { Button } from "@/components/ui/button";
 import { Separator } from "@/components/ui/separator";
 import { RevealText } from "@/components/vendor/reveal-text";
 import { Input } from "@/components/ui/input";
