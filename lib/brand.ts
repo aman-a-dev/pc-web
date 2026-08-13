@@ -1,3 +1,3 @@
 export const BRAND = {
-  name: "Marry COMPUTER",
+  name: "Ja COMPUTER",
 };
